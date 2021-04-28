@@ -166,6 +166,16 @@ Here we have completed our Azure Bicep installation on ubuntu Linux.
 
 # Manual installation process of Azure Bicep on Window 10 using PowerShell.
 
+## Step 1: Install the Azure Az PowerShell module
+You need to install Azure Az module to interact with Azure Cloud, Use the following command for the same.
+
+**Note**: PowerShell 7.x and later is the recommended version of PowerShell for use with the Azure Az PowerShell module on all platforms.
+
+Lets verify your PowerShell version before starting the installation, Execute the following command to get version.
+
+```
+$PSVersionTable.PSVersion
+```
 ## Step 1: Open the PowerShell and execute the given command one by one on the terminal.
 
 ```
