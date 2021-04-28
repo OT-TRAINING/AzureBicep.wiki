@@ -13,6 +13,7 @@ Paste the following command.
 ```
 #!/bin/bash
 
+sudo apt-get update
 curl -sL https://aka.ms/InstallAzureCLIDeb | sudo bash
 sudo apt-get update
 sudo apt-get install ca-certificates curl apt-transport-https lsb-release gnupg -y
@@ -95,7 +96,7 @@ and Paste the following bash scripts in the azure-bicep.sh.
 ```
 #!/bin/bash
 
-
+sudo apt-get update
 curl -Lo bicep.bin https://github.com/Azure/bicep/releases/latest/download/bicep-linux-x64
 chmod +x ./bicep.bin
 sudo mv ./bicep.bin /usr/local/bin/bicep
@@ -123,6 +124,41 @@ After that you need to verify the bicep's installed version by using the given c
 ```
 bicep --help
 ```
+You should get output like this.
+
+```
+Bicep CLI version 0.3.255 (589f0375df)
+
+Usage:
+  bicep build [options] <file>
+    Builds a .bicep file
+
+    Arguments:
+      <file>        The input file.
+
+    Options:
+      --outdir <dir>    Saves the output at the specified directory.
+      --outfile <file>  Saves the output as the specified file path.
+      --stdout          Prints the output to stdout.
+
+    Examples:
+      bicep build file.bicep
+      bicep build file.bicep --stdout
+      bicep build file.bicep --outdir dir1
+      bicep build file.bicep --outfile file.json
+
+  bicep decompile [options] <file>
+    Attempts to decompile a template .json file to .bicep
+
+    Arguments:
+      <file>        The input file.
+
+  bicep [options]
+    Options:
+      --version  -v   Shows bicep version information
+      --help     -h   Shows this usage information
+```
+
 --------------------------------------------------------------------------------------------------------------------------------
 
 # Manual installation process of Azure Bicep on Window 10 using PowerShell.
