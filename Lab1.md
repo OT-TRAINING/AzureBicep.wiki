@@ -46,6 +46,16 @@ You need to use the given command to install the Azure CLI  on Ubuntu machine.
 sh azcli.sh 
 ```
 
+## Sign in to Azure with the Azure CLI
+
+You need to connect az cli with Azure Cloud by using the given command.
+
+```
+az login 
+```
+**Note** - When you execute this command, You will be asked for username and password to authenticate with your machine's browser, In case if your are using remote machine So then you need to open the Azure Portal's link manually in your machine browser and authenticate your self, You will your password in az login command output.   
+
+
 Reference URL - https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-linux?pivots=apt
 
 ---------------------------------------------------------------------------------------------------------------------------
