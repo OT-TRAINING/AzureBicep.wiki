@@ -208,6 +208,14 @@ If you are using remote machine So in that case you need to user another command
 Connect-AzAccount -UseDeviceAuthentication
 ```
 
+If everything is okay So then you will get command output like this.
+
+```
+Account             SubscriptionName TenantId                             Environment
+-------             ---------------- --------                             -----------
+someone@exampe.com  Pay-As-You-Go    xxxx-yyxxxy-zxxxzz-xxzzzxx-yyyyy      AzureCloud
+
+```
 ## Step 1: Open the PowerShell and execute the given command one by one on the terminal.
 
 ```
