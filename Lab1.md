@@ -5,7 +5,7 @@
 You need to create a bash script with named azcli.sh and paste the following command.
 
 ```
-$ vim azcli.sh
+vim azcli.sh
 ```
 
 Paste the following command.
