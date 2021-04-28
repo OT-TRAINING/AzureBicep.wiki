@@ -47,7 +47,7 @@ You need to use the given command to install the Azure CLI  on Ubuntu machine.
 sh azcli.sh 
 ```
 
-## Sign in to Azure with the Azure CLI
+## Step 4: Sign in to Azure with the Azure CLI
 
 You need to connect az cli with Azure Cloud by using the given command.
 
@@ -119,6 +119,8 @@ Now we can execute the bash shell script to install Azure Bicep on ubuntu machin
 ```
 sh azure-bicep.sh
 ```
+## Step 4: Verify Bicep's Version
+
 After that you need to verify the bicep's installed version by using the given command.
 
 ```
