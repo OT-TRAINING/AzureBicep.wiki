@@ -55,6 +55,24 @@ az login
 ```
 **Note** - When you execute this command, Your system browser will open https://microsoft.com/devicelogin portal and You will be asked for username and password to authenticate, In case if your are using remote machine So then you need to open the Azure Portal's [Device Auth](https://microsoft.com/devicelogin) manually in your machine browser and authenticate your self, You will get your password in az login command output.   
 
+If everything okay, So then you will get the Azure Account information like this.
+
+  {
+    "cloudName": "AzureCloud",
+    "homeTenantId": "xxxxxxx-yyyyyyy-zzzzz-aaaaaaaaa",
+    "id": "xxxxxxx-yyyyyyy-zzzzz-aaaaaaaaa",
+    "isDefault": true,
+    "managedByTenants": [],
+    "name": "Pay-As-You-Go",
+    "state": "Enabled",
+    "tenantId": "xxxxxxx-yyyyyyy-zzzzz-aaaaaaaaa",
+    "user": {
+      "name": "someone@example.com",
+      "type": "user"
+    }
+  }
+]
+
 
 Reference URL - https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-linux?pivots=apt
 
