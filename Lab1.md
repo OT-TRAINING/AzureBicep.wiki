@@ -198,7 +198,13 @@ To start working with Azure PowerShell, sign in with your Azure credentials.
 ```
 Connect-AzAccount
 ```
+If you installed Azure AZ on your local window's machine So then your machine open the browser with https://microsoft.com/devicelogin and You need to enter your username and password to authenticate.
 
+If you are using remote machine So in that case you need to user another command to authenticate your self with Azure cloud.
+
+```
+Connect-AzAccount -UseDeviceAuthentication
+```
 
 ## Step 1: Open the PowerShell and execute the given command one by one on the terminal.
 
