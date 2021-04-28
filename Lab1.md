@@ -211,11 +211,13 @@ Connect-AzAccount -UseDeviceAuthentication
 If everything is okay So then you will get command output like this.
 
 ```
-Account             SubscriptionName TenantId                             Environment
--------             ---------------- --------                             -----------
-someone@exampe.com  Pay-As-You-Go    xxxx-yyxxxy-zxxxzz-xxzzzxx-yyyyy      AzureCloud
+Account                SubscriptionName       TenantId                             Environment
+-------                ----------------       --------                             -----------
+someone@exampe.com     Pay-As-You-Go          xxxx-yyxxxy-zxxxzz-xxzzzxx-yyyyy      AzureCloud
 
 ```
+Here we have completed our Azure az installation and authentication process on PowerShell.
+
 ## Step 1: Open the PowerShell and execute the given command one by one on the terminal.
 
 ```
