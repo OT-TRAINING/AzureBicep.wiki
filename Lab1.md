@@ -160,6 +160,7 @@ Usage:
       --version  -v   Shows bicep version information
       --help     -h   Shows this usage information
 ```
+Here we have completed our Azure Bicep installation on ubuntu Linux.
 
 --------------------------------------------------------------------------------------------------------------------------------
 
