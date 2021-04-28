@@ -57,6 +57,7 @@ az login
 
 If everything okay, So then you will get the Azure Account information like this.
 
+```
   {
     "cloudName": "AzureCloud",
     "homeTenantId": "xxxxxxx-yyyyyyy-zzzzz-aaaaaaaaa",
@@ -72,7 +73,8 @@ If everything okay, So then you will get the Azure Account information like this
     }
   }
 ]
-
+```
+Here we have completed our Az CLI installation and configuration on ubuntu Linux. 
 
 Reference URL - https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-linux?pivots=apt
 
