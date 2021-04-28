@@ -176,6 +176,14 @@ Lets verify your PowerShell version before starting the installation, Execute th
 ```
 $PSVersionTable.PSVersion
 ```
+You should get output like this.
+
+```
+Major  Minor  Patch  PreReleaseLabel BuildLabel
+-----  -----  -----  --------------- ----------
+7      1      3
+```
+
 ## Step 1: Open the PowerShell and execute the given command one by one on the terminal.
 
 ```
