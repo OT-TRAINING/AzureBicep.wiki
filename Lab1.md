@@ -1,21 +1,121 @@
-# Lab1
+# Installation of Azure CLI on Ubuntu Linux.
 
-## Lab2
+## Step 1: Create a Bash Script.
 
-### Lab3
-
-#### Lab4
-
-<p> This is normal para </p>
-
-**NOTE: This is note.**
-
+You need to create a bash script with named azcli.sh and paste the following command.
 
 ```
-this is script
-this is code
+$ vim azcli.sh
 ```
 
-![](https://github.com/OT-TRAINING/TerraformAWS/blob/lab2/lab01/image01.jpg)
+Paste the following command.
+
+```
+#!/bin/bash
+
+curl -sL https://aka.ms/InstallAzureCLIDeb | sudo bash
+sudo apt-get update
+sudo apt-get install ca-certificates curl apt-transport-https lsb-release gnupg -y
+curl -sL https://packages.microsoft.com/keys/microsoft.asc |
+    gpg --dearmor |
+    sudo tee /etc/apt/trusted.gpg.d/microsoft.gpg > /dev/null
+
+AZ_REPO=$(lsb_release -cs)
+echo "deb [arch=amd64] https://packages.microsoft.com/repos/azure-cli/ $AZ_REPO main" |
+    sudo tee /etc/apt/sources.list.d/azure-cli.list
+
+sudo apt-get update
+sudo apt-get install azure-cli
+```
+
+Save and exit from the text editor.
+
+## Step 2: Update the Executable Permission
+
+You need to update the required permission on the bash script, Use the following command for the same.
+
+```
+chmod +x azcli.sh
+```
+
+## Step 3: Install the AZ CLI 
+
+You need to use the given command to install the Azure CLI  on Ubuntu machine.
+
+```
+sh azcli.sh 
+```
+
+Reference URL - https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-linux?pivots=apt
+
+---------------------------------------------------------------------------------------------------------------------------
+
+# Installation process of Azure Bicep on Linux.
+
+## Step 1: Create a Bicep Bash Script
+
+Here we can use the bash script to install Azure Bicep on your ubuntu machine.
+
+```
+vim azure-bicep.sh
+```
+
+and Paste the following bash scripts in the azure-bicep.sh.
+
+```
+#!/bin/bash
 
 
+curl -Lo bicep.bin https://github.com/Azure/bicep/releases/latest/download/bicep-linux-x64
+chmod +x ./bicep.bin
+sudo mv ./bicep.bin /usr/local/bin/bicep
+```
+
+After that you need to save and exit from your text editor. 
+
+## Step 2: Update Executable Permission.
+
+Use the following command to give executable permission on azure-bicep.sh bash script.
+
+```
+chmod +x azure-bicep.sh 
+```
+
+## Step 3: Install Bicep 
+
+Now we can execute the bash shell script to install Azure Bicep on ubuntu machine, Use the following command for the same.
+
+```
+sh azure-bicep.sh
+```
+After that you need to verify the bicep's installed version by using the given command.
+
+```
+bicep --help
+```
+--------------------------------------------------------------------------------------------------------------------------------
+
+# Manual installation process of Azure Bicep on Window 10 using PowerShell.
+
+## Step 1: Open the PowerShell and execute the given command one by one on the terminal.
+
+```
+# Create the install folder
+$installPath = "$env:USERPROFILE\.bicep"
+$installDir = New-Item -ItemType Directory -Path $installPath -Force
+$installDir.Attributes += 'Hidden'
+# Fetch the latest Bicep CLI binary
+(New-Object Net.WebClient).DownloadFile("https://github.com/Azure/bicep/releases/latest/download/bicep-win-x64.exe", "$installPath\bicep.exe")
+# Add bicep to your PATH
+$currentPath = (Get-Item -path "HKCU:\Environment" ).GetValue('Path', '', 'DoNotExpandEnvironmentNames')
+if (-not $currentPath.Contains("%USERPROFILE%\.bicep")) { setx PATH ($currentPath + ";%USERPROFILE%\.bicep") }
+if (-not $env:path.Contains($installPath)) { $env:path += ";$installPath" }
+
+```
+## Step 2: Verify the Bicep version
+
+To get the Bicep version on your Window machine, You need to execute the following commnd.
+
+```
+bicep --help
+```
