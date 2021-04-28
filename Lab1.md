@@ -191,6 +191,15 @@ You need to install Azure Az module to interact with Azure Cloud, Use the follow
 Install-Module -Name Az -Scope CurrentUser -Repository PSGallery -Force
 ```
 
+## Step 3: Sign in
+
+To start working with Azure PowerShell, sign in with your Azure credentials.
+
+```
+Connect-AzAccount
+```
+
+
 ## Step 1: Open the PowerShell and execute the given command one by one on the terminal.
 
 ```
