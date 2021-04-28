@@ -195,6 +195,8 @@ Install-Module -Name Az -Scope CurrentUser -Repository PSGallery -Force
 
 To start working with Azure PowerShell, sign in with your Azure credentials.
 
+Note - When you execute this command, Your machine's browser will open https://microsoft.com/devicelogin link and You will be asked for username and password to authenticate, In case if your are using remote machine So then you need to open the Azure Portal's Device Auth manually in your machine's browser and authenticate your self, You will get your password in az login command output.
+
 ```
 Connect-AzAccount
 ```
