@@ -6,10 +6,13 @@ In this Lab we will be creating a Storage account using the ARM template.
 ```
 export rg="armdemorg"
 az group create --name $rg --location "eastus"
-
 ```
 
-Step 2: Create a ARM template for creating the storage account (It is more convenient to have the ARM template plugin installed in VS code)
+Once the Resource group is created you should be able to see the output similar to the below screenshot:
+```
+
+```
+## Step 2: Create a ARM template for creating the storage account (It is more convenient to have the ARM template plugin installed in VS code)
 
 In the storage.json file put the blow content
 
