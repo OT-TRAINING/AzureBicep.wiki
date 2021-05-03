@@ -1,66 +1,72 @@
 
-## Step 1: Create a Resource 
+In this Lab we will be creating a Storage account using the ARM template.
 
-az group create --name ExampleGroup --location "Central US"
+## Step 1: Create a Resource Group
 
-Step 2: Create a AEM template (Json)
+```
+export rg="armdemorg"
+az group create --name $rg --location "eastus"
 
-vim vnet.json
+```
 
+Step 2: Create a ARM template for creating the storage account (It is more convenient to have the ARM template plugin installed in VS code)
+
+In the storage.json file put the blow content
 
 ```
 {
-    "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentTemplate.json#",
+    "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
     "contentVersion": "1.0.0.0",
-    "parameters": {},
+    "parameters": {
+        "storageName": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 24,
+            "defaultValue": "armstg001"
+        },
+        "storageSkus": {
+            "type": "string",
+            "allowedValues": [
+                "Standard_LRS",
+                "Standard_GRS",
+                "Standard_RAGRS",
+                "Standard_ZRS",
+                "Premium_LRS",
+                "Premium_ZRS",
+                "Premium_GZRS",
+                "Standard_RAGZRS"
+            ]
+        }
+    },
+    "functions": [],
+    "variables": {},
     "resources": [
         {
-            "name": "MyVnet",
-            "type": "Microsoft.Network/virtualNetworks",
-            "location": "[resourceGroup().location]",
-            "apiVersion": "2015-06-15",
-            "dependsOn": [],
+            "name": "[parameters('storageName')]",
+            "type": "Microsoft.Storage/storageAccounts",
+            "apiVersion": "2019-06-01",
             "tags": {
-                "displayName": "MyVnet"
+                "displayName": "storageaccount1"
             },
-            "properties": {
-                "addressSpace": {
-                    "addressPrefixes": [
-                        "[variables('MyVnetPrefix')]"
-                    ]
-                },
-                "subnets": [
-                    {
-                        "name": "[variables('MyVnetSubnet1Name')]",
-                        "properties": {
-                            "addressPrefix": "[variables('MyVnetSubnet1Prefix')]"
-                        }
-                    },
-                    {
-                        "name": "[variables('MyVnetSubnet2Name')]",
-                        "properties": {
-                            "addressPrefix": "[variables('MyVnetSubnet2Prefix')]"
-                        }
-                    }
-                ]
+            "location": "[resourceGroup().location]",
+            "kind": "StorageV2",
+            "sku": {
+                "name": "[parameters('storageSkus')]",
+                "tier": "Premium"
             }
         }
     ],
-    "variables": {
-        "MyVnetPrefix": "10.0.0.0/16",
-        "MyVnetSubnet1Name": "Subnet-1",
-        "MyVnetSubnet1Prefix": "10.0.0.0/24",
-        "MyVnetSubnet2Name": "Subnet-2",
-        "MyVnetSubnet2Prefix": "10.0.1.0/24"
-    }
+    "outputs": {}
 }
 
 ``` 
-### Step 3: execute the Az CLI command 
+### Step 3: Now we will deploy this template using the azure cli 
 
- az deployment group create   --name ExampleDeployment   --resource-group ExampleGroup   --template-file vnet.json  
+```
+ az deployment group create --resource-group $rg --template-file storage.json  
 
-You should get output like this.
+```
+Once the deployment is completed we should be able to see the storage account created in the specified resource group.
 
 ```
 
