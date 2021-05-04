@@ -10,7 +10,7 @@ az group create --name $rg --location "eastus"
 
 Once the Resource group is created you should be able to see the output similar to the below screenshot:
 ```
-![](https://github.com/OT-TRAINING/AzureBicep/blob/images/images/RG.png)
+![](https://github.com/OT-TRAINING/AzureBicep/blob/images/RG.png)
 ```
 ## Step 2: Create a ARM template for creating the storage account (It is more convenient to have the ARM template plugin installed in VS code)
 
