@@ -122,7 +122,7 @@ resource stg 'Microsoft.Storage/storageAccounts@2019-06-01' = {
 ### Step 3: Now we will deploy this template using the azure cli 
 
 ```
- az deployment group create --resource-group $rg --template-file storage.json  
+ az deployment group create --resource-group $rg --template-file storage.bicep 
 
 ```
 Once the deployment is completed we should be able to see the storage account created in the specified resource group.
