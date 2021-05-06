@@ -72,3 +72,8 @@ In the storage.json file put the blow content
 Once the deployment is completed we should be able to see the storage account created in the specified resource group.
 
 ![](https://github.com/OT-TRAINING/AzureBicep/blob/images/storage_arm.png)
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Create and deploy first Azure Resource using ARM template.
