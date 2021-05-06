@@ -74,6 +74,8 @@ Once the deployment is completed we should be able to see the storage account cr
 ![](https://github.com/OT-TRAINING/AzureBicep/blob/images/storage_arm.png)
 
 ### Step 4: Verify the Resources 
+https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_bicep_storage_account_creation.PNG
+![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_bicep_storage_account_creation.PNG)
 
 Now you need to login in your Azure portal and verify the resource, which is deployed by ARM template, You should get output like this.
 
