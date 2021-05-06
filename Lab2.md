@@ -116,7 +116,7 @@ In the storage.bicep file put the blow content, Use the below command for the sa
 ```
 vim storage.bicep
 ```
-Paste the following ARM template deployment code like this.
+Paste the following Bicep deployment code like this.
 
 ```
 resource stg 'Microsoft.Storage/storageAccounts@2019-06-01' = {
