@@ -1,7 +1,7 @@
 
 In this Lab we will be creating a Storage account using the ARM template.
 
-## Step 1: Create a Resource Group
+## Step 1: Create a Resource Group using ARM Template
 
 ```
 export rg="armdemorg"
@@ -90,7 +90,7 @@ az group delete --name armdemorg
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Step 1: Create a Resource Group
+## Step 1: Create a Resource Group using Bicep
 
 ```
 export rg="armdemorg"
@@ -103,52 +103,19 @@ Once the Resource group is created you should be able to see the output similar 
 
 ## Step 2: Create a ARM template for creating the storage account (It is more convenient to have the ARM template plugin installed in VS code)
 
-In the storage.json file put the blow content
+In the storage.bicep file put the blow content
 
 ```
-{
-    "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
-    "contentVersion": "1.0.0.0",
-    "parameters": {
-        "storageName": {
-            "type": "string",
-            "minLength": 3,
-            "maxLength": 24,
-            "defaultValue": "armstg001"
-        },
-        "storageSkus": {
-            "type": "string",
-            "allowedValues": [
-                "Standard_LRS",
-                "Standard_GRS",
-                "Standard_RAGRS",
-                "Standard_ZRS",
-                "Premium_LRS",
-                "Premium_ZRS",
-                "Premium_GZRS",
-                "Standard_RAGZRS"
-            ]
-        }
-    },
-    "functions": [],
-    "variables": {},
-    "resources": [
-        {
-            "name": "[parameters('storageName')]",
-            "type": "Microsoft.Storage/storageAccounts",
-            "apiVersion": "2019-06-01",
-            "tags": {
-                "displayName": "storageaccount1"
-            },
-            "location": "[resourceGroup().location]",
-            "kind": "StorageV2",
-            "sku": {
-                "name": "[parameters('storageSkus')]",
-                "tier": "Premium"
-            }
-        }
-    ],
-    "outputs": {}
+resource stg 'Microsoft.Storage/storageAccounts@2019-06-01' = {
+  name: 'bicepstg001'  // must be globally unique
+  location: 'eastus'
+  sku: {
+    name: 'Standard_LRS'
+  }
+  kind: 'StorageV2'
+  properties: {
+    supportsHttpsTrafficOnly: true
+  }
 }
 
 ``` 
