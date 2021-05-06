@@ -17,7 +17,7 @@ Once the Resource group is created you should be able to see the output similar 
 In the storage.json file put the blow content, Use the below command for the same.
 
 ```
-storage.json
+vim storage.json
 ```
 Paste the following ARM template deployment code like this. 
 
