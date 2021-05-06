@@ -77,3 +77,12 @@ Once the deployment is completed we should be able to see the storage account cr
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Create and deploy first Azure Resource using ARM template.
+
+### Lets create a stoarge.json file in your workspace and after that we will deploy the azure storage account by using the Az CLI command-line.
+
+vim storage.json
+
+and paste the following syntax in stoarge.json file like this.
+
+
+
