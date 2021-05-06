@@ -73,6 +73,20 @@ Once the deployment is completed we should be able to see the storage account cr
 
 ![](https://github.com/OT-TRAINING/AzureBicep/blob/images/storage_arm.png)
 
+### Step 4: Verify the Resources 
+
+Now you need to login in your Azure portal and verify the resource, which is deployed by ARM template, You should get output like this.
+
+### Step 5: Remove Deployed Resources 
+
+Once we have verified the deployed resources, We need to delete the created resource group by using the given command.
+
+```
+az group delete --name armdemorg
+```
+
+
+
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
