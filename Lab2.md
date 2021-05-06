@@ -110,7 +110,7 @@ Once the Resource group is created you should be able to see the output similar 
 
 ![](https://github.com/OT-TRAINING/AzureBicep/blob/images/RG.png)
 
-## Step 2: Create a ARM template for creating the storage account (It is more convenient to have the ARM template plugin installed in VS code)
+## Step 2: Create a Azure Bicep template for creating the storage account (It is more convenient to have the Bicep plugin installed in VS code)
 
 In the storage.bicep file put the blow content, Use the below command for the same.
 ```
