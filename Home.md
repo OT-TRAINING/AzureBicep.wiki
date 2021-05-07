@@ -223,7 +223,7 @@ Here we have completed our Azure az installation and authentication process on P
 
 ## Step 1: Install Bicep using PowerShell.
 
-To install Azre Bicep uisng Powershell, You need to execute the below command on your PowerShell.
+To install Azure Bicep using Powershell, You need to execute the below command on your PowerShell.
 
 ```
 # Create the install folder
@@ -282,6 +282,6 @@ Usage:
 
 ```
 
-Here we have installed Azure Az module and Bicep uisng PowerShell.
+Here we have installed Azure Az module and Bicep using PowerShell.
 
 Reference URL - https://docs.microsoft.com/en-us/powershell/azure/install-az-ps?view=azps-5.8.0
