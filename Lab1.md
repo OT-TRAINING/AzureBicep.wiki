@@ -29,7 +29,7 @@ We need to create a resource group by following the steps.
 
 ![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_4.PNG) 
 
-5. Validation
+5. In this step validation will start and check of your inputs.
 
 ![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_4.PNG) 
 
