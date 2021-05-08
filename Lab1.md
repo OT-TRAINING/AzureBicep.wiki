@@ -66,3 +66,11 @@ Here we have created a our recourse group using Azure portal.
 
 ![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_13.PNG)
 
+7. In data protection tab, You need to go default setting as per the screenshot, Click on next button.  
+
+![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_14.PNG)
+
+8. In data protection tab, You need to go default setting as per the screenshot, Click on next button.  
+
+![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_14.PNG)
+
