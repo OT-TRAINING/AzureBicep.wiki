@@ -70,7 +70,7 @@ Here we have created a our recourse group using Azure portal.
 
 ![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_14.PNG)
 
-8. In data protection tab, You need to go default setting as per the screenshot, Click on next button.  
+8. In Tag tab, You can assign label, Click on Review and Create button to deploy the recourse.  
 
-![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_14.PNG)
+![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_16.PNG)
 
