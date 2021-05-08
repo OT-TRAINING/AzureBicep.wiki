@@ -54,6 +54,15 @@ Here we have created a our recourse group using Azure portal.
 
 ![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_10.PNG)
 
-4. For instance details, You need to given storage account name, Region and redundancy as per the screenshot.
+4. For instance details, You need to given storage account name, Region and redundancy as per the screenshot, Click on next button.
 
 ![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_11.PNG)
+
+5. In advanced tab, You need to go default setting as per the screenshot, Click on next button.  
+
+![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_12.PNG)
+
+6. In networking tab, You need to go default setting as per the screenshot, Click on next button.  
+
+![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_13.PNG)
+
