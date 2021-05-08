@@ -13,3 +13,8 @@ https://portal.azure.com/
 
 We need to create a resource group by following the steps.
 
+1. You need to search resource group in search box.
+
+![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_1.PNG)
+
+2. 
