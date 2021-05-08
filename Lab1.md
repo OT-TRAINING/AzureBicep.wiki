@@ -21,4 +21,7 @@ We need to create a resource group by following the steps.
 
 ![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_2.PNG)
 
-3. 
+3. Now You need to select your Subscription, Recourse Group and Region to create it.
+
+![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_3.PNG) 
+
