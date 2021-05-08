@@ -17,6 +17,8 @@ We need to create a resource group by following the steps.
 
 ![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_1.PNG)
 
-After that you should get web page like this.
+2. After that you should get web page like this, Click on Add button to create resource group.
 
 ![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_2.PNG)
+
+3. 
