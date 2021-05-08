@@ -33,3 +33,7 @@ We need to create a resource group by following the steps.
 
 ![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_5.PNG) 
 
+6. Click on Create button to deploy
+
+![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_6.PNG)
+
