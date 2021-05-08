@@ -45,4 +45,15 @@ Here we have created a our recourse group using Azure portal.
 1. You need to search Storage Account in search box.
 
 ![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_8.PNG)
+
+2. Click on Add button to Deploy the storage account.
+
+![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_9.PNG)
  
+3. Select Subscription  and recourse group for Storage Account.
+
+![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_9.PNG)
+
+4. For instance details, You need to given storage account name, Region and redundancy as per the screenshot.
+
+![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_11.PNG)
