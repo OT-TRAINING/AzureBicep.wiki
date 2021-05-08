@@ -52,7 +52,7 @@ Here we have created a our recourse group using Azure portal.
  
 3. Select Subscription  and recourse group for Storage Account.
 
-![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_9.PNG)
+![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_10.PNG)
 
 4. For instance details, You need to given storage account name, Region and redundancy as per the screenshot.
 
