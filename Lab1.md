@@ -31,5 +31,5 @@ We need to create a resource group by following the steps.
 
 5. In this step validation will start and check of your inputs.
 
-![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_4.PNG) 
+![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_5.PNG) 
 
