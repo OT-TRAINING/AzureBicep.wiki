@@ -37,3 +37,12 @@ We need to create a resource group by following the steps.
 
 ![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_6.PNG)
 
+Here we have created a our recourse group using Azure portal.
+
+
+# Creating Storage Account using Azure Portal.
+
+1. You need to search Storage Account in search box.
+
+![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_8.PNG)
+ 
