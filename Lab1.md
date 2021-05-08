@@ -74,3 +74,15 @@ Here we have created a our recourse group using Azure portal.
 
 ![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_16.PNG)
 
+9. Validation will run to check your input to create storage account.  
+
+![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_17.PNG)
+
+10. Validation will run to check your input to create storage account. 
+
+![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_18.PNG)
+
+11. Verify deployed storage account. 
+
+![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_21.PNG)
+
