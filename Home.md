@@ -285,3 +285,6 @@ Usage:
 Here we have installed Azure Az module and Bicep using PowerShell.
 
 Reference URL - https://docs.microsoft.com/en-us/powershell/azure/install-az-ps?view=azps-5.8.0
+
+[Next -> Lab 1](https://github.com/OT-TRAINING/AzureBicep/wiki/Lab1)
+
