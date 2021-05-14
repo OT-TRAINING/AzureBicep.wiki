@@ -49,9 +49,13 @@ output vnet_id string = bicepvnet.id
 ```
 <p> Now we are set with everything now it's time to test if our code is working fine or not. </p>
 
-<p> Use the old commands those we have used to deploy the code </p>
+<p> Use the below mentioned command to deploy the code </p>
 
-###Happy Learning
+```bash
+az deployment group create -g bicepdemo -f param_vnet.bicep --parameters parameters.json -c
+```
+
+### Happy Learning
 
 
 
