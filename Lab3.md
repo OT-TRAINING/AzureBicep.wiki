@@ -54,3 +54,5 @@ Once we have verified the deployed resources, We need to delete the created reso
 ```
 az group delete --name armdemorg
 ```
+
+[Next -> Lab 4](https://github.com/OT-TRAINING/AzureBicep/wiki/Lab4)
