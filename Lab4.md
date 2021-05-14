@@ -57,7 +57,7 @@ az deployment group create -g bicepdemo -f main.bicep --parameters parameter.jso
 
 <p> Everything should work fine and this is end of our lab. </p>
 
-### Happy Learning
+# Happy Learning
 
 
 
