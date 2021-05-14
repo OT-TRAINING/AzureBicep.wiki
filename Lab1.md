@@ -86,3 +86,4 @@ Here we have created a our recourse group using Azure portal.
 
 ![](https://github.com/OT-TRAINING/AzureBicep/blob/images/azure_21.PNG)
 
+[Next -> Lab 2](https://github.com/OT-TRAINING/AzureBicep/wiki/Lab2)
